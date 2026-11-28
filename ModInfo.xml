@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<mod description="Use tools on almost any planet in Spore!" displayName="VanillaCold_AnyToolAnyWhere" dllsBuild="$SPOREMOD_DLLS_BUILD" hasCustomInstaller="false" installerSystemVersion="1.0.1.2" isExperimental="true" unique="VanillaCold_AnyToolAnyWhere">
+<mod description="Use tools on any planet; even on other homeworlds and monoliths on Earth!" displayName="VanillaCold_AnyToolAnyWhere" dllsBuild="$SPOREMOD_DLLS_BUILD" hasCustomInstaller="false" installerSystemVersion="1.0.1.2" isExperimental="true" unique="VanillaCold_AnyToolAnyWhere">
+  <prerequisite game="GalacticAdventures">VanillaCold_AnyToolAnyWhere.package</prerequisite>
   <prerequisite>AnyToolAnywhere.dll</prerequisite>
 </mod>
