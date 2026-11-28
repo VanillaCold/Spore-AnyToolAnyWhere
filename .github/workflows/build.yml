@@ -125,7 +125,7 @@ jobs:
     if: ${{ toJSON(fromJSON(needs.find-cpp-projects.outputs.matrix).solution) != '[]' }}
     strategy:
       matrix: ${{ fromJSON(needs.find-cpp-projects.outputs.matrix) }}
-    runs-on: windows-2022
+    runs-on: windows-2025-vs2026
     steps:
       - run: echo "Building DLL for C++ Project ${{ matrix.solution.directory }}"
 
