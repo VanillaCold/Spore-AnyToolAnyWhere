@@ -67,6 +67,10 @@ virtual_detour(ToolUpdateDetour, Simulator::cToolStrategy, Simulator::cToolStrat
 			{
 				return original_function(this, pTool, showErrors, ppFailText);
 			}
+			if (pTool->mUseCost > Simulator::GetPlayerEmpire()->mEmpireMoney)
+			{
+				return original_function(this, pTool, showErrors, ppFailText);
+			}
 			auto context = Simulator::SpacePlayerData::Get()->mCurrentContext;
 			switch(pTool->mContext)
 			{
