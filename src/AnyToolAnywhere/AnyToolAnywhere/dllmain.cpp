@@ -5,6 +5,7 @@
 
 void Initialize()
 {
+	ModAPI::Log("AnyTool, AnyWhere initialized!");
 }
 
 void Dispose()
