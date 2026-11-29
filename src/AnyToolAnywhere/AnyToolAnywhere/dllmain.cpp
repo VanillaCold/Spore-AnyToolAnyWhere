@@ -22,7 +22,7 @@ bool IsSpecialToolValid(Simulator::cToolStrategy* strat, Simulator::cSpaceToolDa
 		// Otherwise you'd get all sorts of weirdness, or you'd get a big ol' game crash.
 		case (id("monolith")):
 		{
-			if (starR->mTechLevel != Simulator::TechLevel::Empire)
+			if (starR->mTechLevel == Simulator::TechLevel::Empire)
 			{
 				return false;
 			}
