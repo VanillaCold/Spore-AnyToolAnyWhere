@@ -18,11 +18,11 @@ bool IsSpecialToolValid(Simulator::cToolStrategy* strat, Simulator::cSpaceToolDa
 	auto starR = Simulator::GetActiveStarRecord();
 	switch(pTool->GetItemID().instanceID)
 	{
-		// Monolith can only work on a planet without a sentient species and with animals!!
+		// Monolith can only work on a planet without a space empire and with animals!!
 		// Otherwise you'd get all sorts of weirdness, or you'd get a big ol' game crash.
 		case (id("monolith")):
 		{
-			if (starR->mpSpeciesProfile != nullptr)
+			if (starR->mTechLevel != Simulator::TechLevel::Empire)
 			{
 				return false;
 			}
