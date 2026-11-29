@@ -114,7 +114,7 @@ void AttachDetours()
 {
 	// for some reason ToolUpdateDetour::attach(GetAddress(cToolStrategy, Update)); isn't compiling??? genuinely not sure why, that is the correct notation.
 	// but as a workaround uhhhh here's johnny!!
-	ToolUpdateDetour::attach(ModAPI::ChooseAddress(0x1056CC0, 0x1056130));
+	ToolUpdateDetour::attach(Address(ModAPI::ChooseAddress(0x1056CC0, 0x1056130)));
 }
 
 
